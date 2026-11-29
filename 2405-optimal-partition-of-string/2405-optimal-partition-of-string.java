@@ -3,13 +3,12 @@ class Solution {
         Set<Character> set = new HashSet<>();
         int count = 0;
         for(int i=0;i<s.length();i++){
-            int size1 = set.size();
-            set.add(s.charAt(i));
-            int size2 = set.size();
-            if(size1==size2){
+            char ch = s.charAt(i);
+            if(!set.contains(ch)) set.add(ch);
+            else{
                 count++;
                 set.clear();
-                set.add(s.charAt(i));
+                set.add(ch);
             }
         }
         if(set.size()!=0) count++;
