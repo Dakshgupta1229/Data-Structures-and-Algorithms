@@ -15,49 +15,55 @@ class Node {
 
 class Solution {
     public Node copyRandomList(Node head) {
-        Node temp = new Node(10);
-        Node t = temp;
-        Node temp2 = head;
-        while(temp2!=null){
-            Node tt = new Node(temp2.val);
-            temp.next = tt;
+        Node list = new Node(10);
+        Node l = list;
+        Node temp = head;
+        while(temp!=null){
+            Node t = new Node(temp.val);
+            list.next = t;
+            list = list.next;
             temp = temp.next;
-            temp2 = temp2.next;
         }
-        t = t.next;
+        l = l.next;
+        Node list2 = head;
+        Node list3 = l;
+        Node list4 = new Node(10);
+        Node list5 = list4;
+        while(list2!=null && list3!=null){
+            list4.next = list2;
+            list4 = list4.next;
+            list2 = list2.next;
+            list4.next = list3;
+            list4 = list4.next;
+            list3 = list3.next;
+        }
+        list4.next = null;
+        list5 = list5.next;
+        Node temp7 = list5;
+        while(list5!=null){
+            Node tt = list5;
+            if(list5.random==null) list5.next.random = null;
+            else{
+                list5.next.random = list5.random.next;
+            }
+            list5 = list5.next.next;
+        }
+        Node original = new Node(10);
+        Node o = original;
         Node result = new Node(10);
         Node r = result;
-        while(head!=null && t!=null){
-            result.next = head;
+        while(temp7!=null){
+            original.next = temp7;
+            original = original.next;
+            temp7 = temp7.next;
+            result.next = temp7;
             result = result.next;
-            head = head.next;
-            result.next = t;
-            result = result.next;
-            t = t.next;
+            temp7 = temp7.next;
         }
-        r = r.next;
-        Node temp3 = r;
-        while(temp3!=null){
-            if(temp3.random==null) temp3.next.random = null;
-            else temp3.next.random = temp3.random.next;
-            temp3 = temp3.next.next;
-        }
-        Node first = new Node(10);
-        Node f = first;
-        Node second = new Node(10);
-        Node s = second;
-        while(r!=null){
-            first.next = r;
-            first = first.next;
-            r = r.next;
-            second.next = r;
-            second = second.next;
-            r = r.next;
-        }
-        first.next = null;
-        second.next = null;
-        head = f.next;
-        return s.next;
-
+        if(original!=null) original.next = null;
+        if(result!=null) result.next = null;
+        System.out.println();
+        head = o.next;
+        return r.next;
     }
 }
