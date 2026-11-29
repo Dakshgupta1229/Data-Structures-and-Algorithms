@@ -1,16 +1,12 @@
 class Solution {
     public int minLengthAfterRemovals(String s) {
-        Map<Character,Integer> map = new HashMap<>();
-        int count1 = 0;
-        int count2 = 0;
+        int count_a = 0;
+        int count_b = 0;
         for(int i=0;i<s.length();i++){
-            if(map.containsKey(s.charAt(i))){
-                map.put(s.charAt(i),map.get(s.charAt(i)) + 1);
-            }
-            else map.put(s.charAt(i),1);
+            char ch = s.charAt(i);
+            if(ch=='a') count_a++;
+            else count_b++;
         }
-        if(map.containsKey('a')) count1 = map.get('a');
-        if(map.containsKey('b')) count2 = map.get('b');
-        return Math.abs(count1 - count2);
+        return Math.abs(count_a - count_b);
     }
 }
