@@ -1,18 +1,17 @@
 class Solution {
     public int partitionArray(int[] nums, int k) {
+        if(nums.length==1) return 1;
         Arrays.sort(nums);
-        int min_value = nums[0];
-        int max_value = nums[0];
+        int min_ele = nums[0];
         int count = 0;
-        for(int i=0;i<nums.length;i++){
-            max_value = nums[i];
-            int diff = max_value - min_value;
-            if(diff>k){
+        for(int i=1;i<nums.length;i++){
+            if(nums[i]-min_ele<=k) continue;
+            else{
                 count++;
-                min_value = nums[i];
-                max_value = nums[i];
+                min_ele = nums[i];
             }
         }
-        return count + 1;
+        if(nums[nums.length-1]-min_ele<=k) count++;
+        return count;
     }
 }
