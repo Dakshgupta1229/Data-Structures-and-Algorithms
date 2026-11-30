@@ -15,22 +15,25 @@
  */
 class Solution {
 
-    void traverse(TreeNode root,List<Integer> list){
+    void traverse(TreeNode root,StringBuilder str){
         if(root==null) return;
         if(root.left==null && root.right==null){
-            list.add(root.val);
+            str.append(Integer.toString(root.val));
+            str.append("->");
             return;
         }
-        traverse(root.left,list);
-        traverse(root.right,list);
+        traverse(root.left,str);
+        traverse(root.right,str);
     }
 
     public boolean leafSimilar(TreeNode root1, TreeNode root2) {
-        List<Integer> list1 = new ArrayList<>();
-        List<Integer> list2 = new ArrayList<>();
-        traverse(root1,list1);
-        traverse(root2,list2);
-        if(list1.equals(list2)) return true;
+        StringBuilder str1 = new StringBuilder();
+        StringBuilder str2 = new StringBuilder();
+        traverse(root1,str1);
+        traverse(root2,str2);
+        String str3 = str1.toString();
+        String str4 = str2.toString();
+        if(str3.equals(str4)) return true;
         return false;
     }
 }
