@@ -15,22 +15,20 @@
  */
 class Solution {
 
-    void traverse(TreeNode root,List<String> list,String str){
+    void traverse(TreeNode root,String str,List<String> list){
         if(root==null) return;
         if(root.left==null && root.right==null){
             str = str + Integer.toString(root.val);
             list.add(str);
             return;
         }
-        str = str + Integer.toString(root.val);
-        str = str + "->";
-        traverse(root.left,list,str);
-        traverse(root.right,list,str);
+        traverse(root.left,str+Integer.toString(root.val)+"->",list);
+        traverse(root.right,str+Integer.toString(root.val)+"->",list);
     }
 
     public List<String> binaryTreePaths(TreeNode root) {
         List<String> list = new ArrayList<>();
-        traverse(root,list,"");
+        traverse(root,"",list);
         return list;
     }
 }
