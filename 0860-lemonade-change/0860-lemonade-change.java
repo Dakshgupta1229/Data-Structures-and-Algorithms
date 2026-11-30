@@ -7,12 +7,12 @@ class Solution {
             if(bills[i]==5) five++;
             else if(bills[i]==10){
                 ten++;
-                if(five>=1) five--;
+                if(five>0) five--;
                 else return false;
             }
             else{
                 twenty++;
-                if(ten>=1 && five>=1){
+                if(ten>0 && five>0){
                     ten--;
                     five--;
                 }
