@@ -2,8 +2,9 @@ class Solution {
     public boolean searchMatrix(int[][] matrix, int target) {
         int row = matrix.length;
         int column = matrix[0].length;
+        int n = row * column;
         int low = 0;
-        int high = row * column - 1;
+        int high = n-1;
         while(low<=high){
             int mid = low + (high-low)/2;
             int r = mid/column;
