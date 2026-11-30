@@ -15,20 +15,21 @@
  */
 class Solution {
 
-    void traverse(TreeNode root,int value,int[] arr){
+    void traverse(TreeNode root,int val,int[] arr){
         if(root==null) return;
-        if(root.val!=value){
+        if(root.val!=val){
             arr[0] = 1;
             return;
         }
         if(arr[0]==1) return;
-        traverse(root.left,value,arr);
-        traverse(root.right,value,arr);
+        traverse(root.left,val,arr);
+        traverse(root.right,val,arr);
     }
 
     public boolean isUnivalTree(TreeNode root) {
-        int []arr = {0};
-        traverse(root,root.val,arr);
+        int val = root.val;
+        int[] arr = {0};
+        traverse(root,val,arr);
         if(arr[0]==0) return true;
         return false;
     }
