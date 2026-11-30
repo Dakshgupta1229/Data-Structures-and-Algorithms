@@ -10,7 +10,6 @@ class Solution {
                 int ele = (int)Math.ceil((double)nums[i]/(double)mid);
                 sum = sum + ele;
             }
-            System.out.println(mid+" "+sum);
             if(sum<=threshold){
                 ans = mid;
                 high = mid - 1;
