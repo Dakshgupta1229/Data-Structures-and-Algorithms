@@ -5,24 +5,19 @@ class Solution {
         while(low<=high){
             int mid = low + (high-low)/2;
             int max_ele = Integer.MIN_VALUE;
-            int r = -1;
-            int c = -1;
+            int r1 = -1;
+            int c1 = -1;
             for(int i=0;i<mat.length;i++){
                 if(max_ele<mat[i][mid]){
                     max_ele = mat[i][mid];
-                    r = i;
-                    c = mid;
+                    r1 = i;
+                    c1 = mid;
                 }
             }
-            int left = -1;
-            int right = -1;
-            if(c+1<mat[0].length) right = mat[r][c+1];
-            if(c-1>=0) left = mat[r][c-1];
-            if(max_ele>left && max_ele>right){
-                return new int[]{r,c};
-            }
-            else if(left>=max_ele) high = mid - 1;
-            else low = mid + 1;
+            if(c1-1>=0 && mat[r1][c1-1]>max_ele) high = mid - 1;
+            else if(c1+1<mat[0].length && mat[r1][c1+1]>max_ele) low = mid + 1;
+            else return new int[]{r1,c1};
+
         }
         return new int[]{-1,-1};
     }
