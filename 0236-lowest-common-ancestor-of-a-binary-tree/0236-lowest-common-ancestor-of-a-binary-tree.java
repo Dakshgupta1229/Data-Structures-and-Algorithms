@@ -13,8 +13,8 @@ class Solution {
         if(root==p || root==q) return root;
         TreeNode left_tree = lowestCommonAncestor(root.left,p,q);
         TreeNode right_tree = lowestCommonAncestor(root.right,p,q);
-        if(left_tree==null) return right_tree;
-        if(right_tree==null) return left_tree;
-        return root;
+        if(left_tree!=null && right_tree!=null) return root;
+        if(left_tree!=null) return left_tree;
+        return right_tree;
     }
 }
