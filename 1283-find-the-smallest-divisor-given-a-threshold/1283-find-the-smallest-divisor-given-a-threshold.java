@@ -7,10 +7,10 @@ class Solution {
             int mid = low + (high-low)/2;
             int sum = 0;
             for(int i=0;i<nums.length;i++){
-                double ele = (double)nums[i]/(double)mid;
-                sum = sum + (int)Math.ceil(ele);
+                int ele = (int)Math.ceil((double)nums[i]/(double)mid);
+                sum = sum + ele;
             }
-            System.out.println(sum + " " + mid);
+            System.out.println(mid+" "+sum);
             if(sum<=threshold){
                 ans = mid;
                 high = mid - 1;
