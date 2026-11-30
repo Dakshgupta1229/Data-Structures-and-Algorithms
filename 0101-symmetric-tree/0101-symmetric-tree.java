@@ -15,7 +15,7 @@
  */
 class Solution {
 
-    void traverse(TreeNode root1,TreeNode root2,int []arr){
+    void traverse(TreeNode root1,TreeNode root2,int[] arr){
         if(root1==null && root2==null) return;
         if(root1==null || root2==null){
             arr[0] = 1;
