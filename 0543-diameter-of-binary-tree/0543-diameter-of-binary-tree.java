@@ -20,17 +20,17 @@ class Solution {
         return 1 + Math.max(level(root.left),level(root.right));
     }
 
-    void traverse(TreeNode root,int[] max_length){
+    void traverse(TreeNode root,int[] arr){
         if(root==null) return;
         int sum = level(root.left) + level(root.right);
-        if(max_length[0]<sum) max_length[0] = sum;
-        traverse(root.left,max_length);
-        traverse(root.right,max_length);
+        if(arr[0]<sum) arr[0] = sum;
+        traverse(root.left,arr);
+        traverse(root.right,arr);
     }
 
     public int diameterOfBinaryTree(TreeNode root) {
-        int[] max_length = {0};
-        traverse(root,max_length);
-        return max_length[0];
+        int[] arr = {0};
+        traverse(root,arr);
+        return arr[0];
     }
 }
