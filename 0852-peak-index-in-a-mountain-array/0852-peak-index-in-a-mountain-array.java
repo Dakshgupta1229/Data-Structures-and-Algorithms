@@ -1,6 +1,5 @@
 class Solution {
     public int peakIndexInMountainArray(int[] arr) {
-        int pivot_idx = -1;
         int low = 0;
         int high = arr.length-1;
         while(low<=high){
@@ -12,6 +11,5 @@ class Solution {
             else high = mid - 1;
         }
         return -1;
-
     }
 }
