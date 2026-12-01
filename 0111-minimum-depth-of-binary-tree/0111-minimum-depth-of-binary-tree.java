@@ -27,9 +27,9 @@ class Solution {
     }
 
     public int minDepth(TreeNode root) {
+        if(root==null) return 0;
         int[] arr = {Integer.MAX_VALUE};
         traverse(root,0,arr);
-        if(arr[0]==Integer.MAX_VALUE) arr[0] = 0;
         return arr[0];
     }
 }
