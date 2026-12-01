@@ -20,15 +20,16 @@ class Solution {
         q.offer(root);
         while(q.size()>0){
             int n = q.size();
+            int n1 = n;
             double sum = 0;
             for(int i=0;i<n;i++){
                 TreeNode temp = q.peek();
-                q.poll();
                 sum = sum + (double)temp.val;
+                q.poll();
                 if(temp.left!=null) q.offer(temp.left);
                 if(temp.right!=null) q.offer(temp.right);
             }
-            list.add(sum/(double)n);
+            list.add(sum/(double)n1);
         }
         return list;
     }
