@@ -15,30 +15,31 @@
  */
 class Solution {
 
-    void traverse(TreeNode root,List<Integer> list,int[] arr){
+    void traverse(TreeNode root,String str,int[] arr){
         if(root==null) return;
         if(root.left==null && root.right==null){
-            list.add(root.val);
-            int n = 0;
-            int idx = 0;
-            for(int i=list.size()-1;i>=0;i--){
-                n = n + (int)(Math.pow(2,idx) * list.get(i));
-                idx++;
+            str = str + Integer.toString(root.val);
+            List<Integer> list = new ArrayList<>();
+            for(int i=0;i<str.length();i++){
+                int value = str.charAt(i) - 48;
+                list.add(value);
             }
-            arr[0] = arr[0] + n;
-            list.remove(list.size()-1);
+            for(int i=1;i<list.size();i++){
+                int val1 = list.get(i);
+                int val2 = list.get(i-1);
+                list.set(i,2*val2+val1); 
+            }
+            if(list.size()>0) arr[0] = arr[0] + list.get(list.size()-1);
             return;
         }
-        list.add(root.val);
-        traverse(root.left,list,arr);
-        traverse(root.right,list,arr);
-        list.remove(list.size()-1);
+        traverse(root.left,str+Integer.toString(root.val),arr);
+        traverse(root.right,str+Integer.toString(root.val),arr);
+        
     }
 
     public int sumRootToLeaf(TreeNode root) {
         int[] arr = {0};
-        List<Integer> list = new ArrayList<>();
-        traverse(root,list,arr);
+        traverse(root,"",arr);
         return arr[0];
     }
 }
