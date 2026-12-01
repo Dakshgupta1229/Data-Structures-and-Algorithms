@@ -22,8 +22,8 @@ class Solution {
             arr[0] = arr[0] + Integer.parseInt(str);
             return;
         }
-        traverse(root.left,str +Integer.toString(root.val),arr);
-        traverse(root.right,str + Integer.toString(root.val),arr);
+        traverse(root.left,str+Integer.toString(root.val),arr);
+        traverse(root.right,str+Integer.toString(root.val),arr);
     }
 
     public int sumNumbers(TreeNode root) {
