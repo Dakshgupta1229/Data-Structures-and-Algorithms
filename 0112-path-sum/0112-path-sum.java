@@ -15,23 +15,23 @@
  */
 class Solution {
 
-    void traverse(TreeNode root,int target,int sum,int[] arr){
+    void traverse(TreeNode root,int sum,int targetSum,int[] arr){
         if(root==null) return;
         if(root.left==null && root.right==null){
             sum = sum + root.val;
-            if(sum==target){
+            if(sum==targetSum){
                 arr[0] = 1;
                 return;
             }
         }
         if(arr[0]==1) return;
-        traverse(root.left,target,sum+root.val,arr);
-        traverse(root.right,target,sum+root.val,arr);
+        traverse(root.left,sum+root.val,targetSum,arr);
+        traverse(root.right,sum+root.val,targetSum,arr);
     }
 
     public boolean hasPathSum(TreeNode root, int targetSum) {
         int[] arr = {0};
-        traverse(root,targetSum,0,arr);
+        traverse(root,0,targetSum,arr);
         if(arr[0]==1) return true;
         return false;
     }
