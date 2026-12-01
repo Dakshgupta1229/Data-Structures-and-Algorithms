@@ -22,11 +22,10 @@ class Solution {
 
     void traverse(TreeNode root,int[] arr){
         if(root==null) return;
-        int left_tree = level(root.left);
-        int right_tree = level(root.right);
-        if(Math.abs(left_tree-right_tree)>1){
+        int left_level = level(root.left);
+        int right_level = level(root.right);
+        if(Math.abs(left_level-right_level)>1){
             arr[0] = 1;
-            return;
         }
         if(arr[0]==1) return;
         traverse(root.left,arr);
