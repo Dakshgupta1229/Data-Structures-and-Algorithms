@@ -14,21 +14,17 @@
  * }
  */
 class Solution {
+
+    void traverse(TreeNode root,List<Integer> list){
+        if(root==null) return;
+        traverse(root.left,list);
+        list.add(root.val);
+        traverse(root.right,list);
+    }
+
     public List<Integer> inorderTraversal(TreeNode root) {
         List<Integer> list = new ArrayList<>();
-        Stack<TreeNode> st = new Stack<>();
-        while(st.size()>0 || root!=null){
-            if(root!=null){
-                st.push(root);
-                root = root.left;
-            }
-            else{
-                TreeNode temp = st.peek();
-                st.pop();
-                list.add(temp.val);
-                root = temp.right;
-            }
-        }
+        traverse(root,list);
         return list;
     }
 }
