@@ -22,17 +22,17 @@ class Solution {
         int count = 0;
         while(q.size()>0){
             int n = q.size();
-            List<Integer> list1 = new ArrayList<>();
+            List<Integer> list2 = new ArrayList<>();
             for(int i=0;i<n;i++){
                 TreeNode temp = q.peek();
                 q.poll();
-                list1.add(temp.val);
+                list2.add(temp.val);
                 if(temp.left!=null) q.offer(temp.left);
                 if(temp.right!=null) q.offer(temp.right);
             }
-            if(count%2!=0) Collections.reverse(list1);
+            if(count%2!=0) Collections.reverse(list2);
+            list.add(list2);
             count++;
-            list.add(list1);
         }
         return list;
     }
