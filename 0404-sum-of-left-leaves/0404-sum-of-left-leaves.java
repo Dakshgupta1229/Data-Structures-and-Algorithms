@@ -17,10 +17,8 @@ class Solution {
 
     void traverse(TreeNode root,int[] arr){
         if(root==null) return;
-        if(root.left!=null){
-            if(root.left.left==null && root.left.right==null){
-                arr[0] = arr[0] + root.left.val;
-            }
+        if(root.left!=null && root.left.left==null && root.left.right==null){
+            arr[0] = arr[0] + root.left.val;
         }
         traverse(root.left,arr);
         traverse(root.right,arr);
