@@ -15,27 +15,27 @@
  */
 class Solution {
 
-    void traverse(TreeNode root,List<Integer> list){
+    void preorder_traversal(TreeNode root,List<Integer> list){
         if(root==null) return;
         list.add(root.val);
-        traverse(root.left,list);
-        traverse(root.right,list);
+        preorder_traversal(root.left,list);
+        preorder_traversal(root.right,list);
     }
 
     public int findSecondMinimumValue(TreeNode root) {
         List<Integer> list = new ArrayList<>();
-        traverse(root,list);
-        int min_value = list.get(0);
-        long s_value = Long.MAX_VALUE;
-        for(int i=1;i<list.size();i++){
-            if(min_value>list.get(i)){
-                s_value = min_value;
-                min_value = list.get(i);
-            }
-            if(s_value>list.get(i) && list.get(i)!=min_value){
-                s_value = list.get(i);
+        preorder_traversal(root,list);
+        long min_ele = Long.MAX_VALUE;
+        for(int i=0;i<list.size();i++){
+            if(min_ele>(long)list.get(i)) min_ele = (long)list.get(i);
+        }
+        long s_min = Long.MAX_VALUE;
+        for(int i=0;i<list.size();i++){
+            if(s_min>(long)list.get(i) && (long)list.get(i)!=min_ele){
+                s_min = list.get(i);
             }
         }
-        return (int)s_value;
+        if(s_min==Long.MAX_VALUE) return -1;
+        return (int)s_min;
     }
 }
