@@ -15,7 +15,7 @@
  */
 class Solution {
     public int deepestLeavesSum(TreeNode root) {
-        int[] arr = {0};
+        int result = 0;
         Queue<TreeNode> q = new LinkedList<>();
         q.offer(root);
         while(q.size()>0){
@@ -28,8 +28,8 @@ class Solution {
                 if(temp.left!=null) q.offer(temp.left);
                 if(temp.right!=null) q.offer(temp.right);
             }
-            arr[0] = sum;
+            result = sum;
         }
-        return arr[0];
+        return result;
     }
 }
