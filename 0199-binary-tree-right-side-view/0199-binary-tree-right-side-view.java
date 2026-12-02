@@ -21,15 +21,15 @@ class Solution {
         q.offer(root);
         while(q.size()>0){
             int n = q.size();
-            int value = -1;
+            int ele = -1;
             for(int i=0;i<n;i++){
                 TreeNode temp = q.peek();
                 q.poll();
-                value = temp.val;
+                ele = temp.val;
                 if(temp.left!=null) q.offer(temp.left);
                 if(temp.right!=null) q.offer(temp.right);
             }
-            list.add(value);
+            list.add(ele);
         }
         return list;
     }
