@@ -14,17 +14,19 @@
  * }
  */
 class Solution {
-
-    void traverse(TreeNode root,List<Integer> list){
-        if(root==null) return;
-        traverse(root.left,list);
-        traverse(root.right,list);
-        list.add(root.val);
-    }
-
     public List<Integer> postorderTraversal(TreeNode root) {
+        if(root==null) return new ArrayList<>();
         List<Integer> list = new ArrayList<>();
-        traverse(root,list);
+        Stack<TreeNode> st = new Stack<>();
+        st.push(root);
+        while(st.size()>0){
+            TreeNode temp = st.peek();
+            st.pop();
+            list.add(temp.val);
+            if(temp.left!=null) st.push(temp.left);
+            if(temp.right!=null) st.push(temp.right);
+        }
+        Collections.reverse(list);
         return list;
     }
 }
