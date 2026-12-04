@@ -15,17 +15,17 @@
  */
 class Solution {
 
-    void traverse2(TreeNode root,int target,long sum,int[] arr){
+    void traverse2(TreeNode root,long sum,int targetSum,int[] arr){
         if(root==null) return;
-        sum = sum + root.val;
-        if(sum==target) arr[0] = arr[0] + 1;
-        traverse2(root.left,target,sum,arr);
-        traverse2(root.right,target,sum,arr);
+        sum = sum + (long)root.val;
+        if(sum==(long)targetSum) arr[0] = arr[0] + 1;
+        traverse2(root.left,sum,targetSum,arr);
+        traverse2(root.right,sum,targetSum,arr);
     }
 
     void traverse(TreeNode root,int targetSum,int[] arr){
         if(root==null) return;
-        traverse2(root,targetSum,0,arr);
+        traverse2(root,(long)0,targetSum,arr);
         traverse(root.left,targetSum,arr);
         traverse(root.right,targetSum,arr);
     }
