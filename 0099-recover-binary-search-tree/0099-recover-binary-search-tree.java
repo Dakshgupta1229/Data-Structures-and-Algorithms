@@ -13,27 +13,40 @@
  *     }
  * }
  */
+
 class Solution {
 
-    void traverse(TreeNode root,List<Integer> list){
+    TreeNode first = null;
+    TreeNode middle = null;
+    TreeNode last = null;
+    TreeNode prev = null;
+
+    void inorder(TreeNode root){
         if(root==null) return;
-        traverse(root.left,list);
-        list.add(root.val);
-        traverse(root.right,list);
-    }
-    void traverse2(TreeNode root,List<Integer> list,int[] arr){
-        if(root==null) return;
-        traverse2(root.left,list,arr);
-        root.val = list.get(arr[0]);
-        arr[0] = arr[0] + 1;
-        traverse2(root.right,list,arr);
+        inorder(root.left);
+        if(prev!=null && root.val<prev.val){
+            if(first==null && middle==null){
+                first = prev;
+                middle = root;
+            }
+            else last = root;
+        }
+        prev = root;
+        inorder(root.right);
     }
 
     public void recoverTree(TreeNode root) {
-        List<Integer> list = new ArrayList<>();
-        traverse(root,list);
-        Collections.sort(list);
-        int[] arr = {0};
-        traverse2(root,list,arr);
+        inorder(root);
+        if(first!=null && last!=null){
+            int temp = first.val;
+            first.val = last.val;
+            last.val = temp;
+        }
+        else if(first!=null && middle!=null){
+            int temp = first.val;
+            first.val = middle.val;
+            middle.val = temp;
+        }
+        
     }
 }
