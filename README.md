@@ -54,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/0560-subarray-sum-equals-k) |
 | [0594-longest-harmonious-subsequence](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/0594-longest-harmonious-subsequence) |
 | [0598-range-addition-ii](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/0598-range-addition-ii) |
+| [0624-maximum-distance-in-arrays](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/0624-maximum-distance-in-arrays) |
 | [0641-design-circular-deque](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/0641-design-circular-deque) |
 | [0654-maximum-binary-tree](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/0654-maximum-binary-tree) |
 | [0658-find-k-closest-elements](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/0658-find-k-closest-elements) |
@@ -274,6 +275,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/0011-container-with-most-water) |
 | [0055-jump-game](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/0055-jump-game) |
 | [0455-assign-cookies](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/0455-assign-cookies) |
+| [0624-maximum-distance-in-arrays](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/0624-maximum-distance-in-arrays) |
 | [0678-valid-parenthesis-string](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/0678-valid-parenthesis-string) |
 | [0807-max-increase-to-keep-city-skyline](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/0807-max-increase-to-keep-city-skyline) |
 | [0860-lemonade-change](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/0860-lemonade-change) |
