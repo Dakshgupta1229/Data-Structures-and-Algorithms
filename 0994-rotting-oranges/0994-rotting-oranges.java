@@ -10,13 +10,13 @@ class Pair{
 
 class Solution {
     public int orangesRotting(int[][] grid) {
-        Queue<Pair> q = new LinkedList<>();
         int[][] visited = new int[grid.length][grid[0].length];
+        Queue<Pair> q = new LinkedList<>();
         for(int i=0;i<grid.length;i++){
             for(int j=0;j<grid[i].length;j++){
                 if(grid[i][j]==2){
-                    q.offer(new Pair(i,j));
                     visited[i][j] = 1;
+                    q.offer(new Pair(i,j));
                 }
             }
         }
@@ -34,7 +34,7 @@ class Solution {
                 for(int j=0;j<delrow.length;j++){
                     int new_row = row + delrow[j];
                     int new_col = column + delcol[j];
-                    if(new_row>=0 && new_row<grid.length && new_col>=0 && new_col<grid[0].length && grid[new_row][new_col]==1 && visited[new_row][new_col]!=1){
+                    if(new_row>=0 && new_row<grid.length && new_col>=0 && new_col<grid[0].length && visited[new_row][new_col]!=1 && grid[new_row][new_col]==1){
                         flag = true;
                         visited[new_row][new_col] = 1;
                         q.offer(new Pair(new_row,new_col));
