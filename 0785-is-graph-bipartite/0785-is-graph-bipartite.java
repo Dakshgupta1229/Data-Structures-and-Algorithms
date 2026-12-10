@@ -7,12 +7,12 @@ class Solution {
         for(int i=0;i<graph[start].length;i++){
             int ele = graph[start][i];
             if(visited[ele]==-1){
-                boolean result = dfs(ele,start,graph,visited);
-                if(result==true) return true;
+                if(dfs(ele,start,graph,visited)) return true;
             }
             else if(visited[ele]==visited[start]) return true;
         }
         return false;
+
     }
 
     public boolean isBipartite(int[][] graph) {
