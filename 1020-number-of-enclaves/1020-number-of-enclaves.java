@@ -40,7 +40,6 @@ class Solution {
             int row = q.peek().first;
             int column = q.peek().second;
             q.poll();
-            grid[row][column] = 0;
             int[] delrow = {0,-1,0,1};
             int[] delcol = {-1,0,1,0};
             for(int i=0;i<delrow.length;i++){
@@ -53,9 +52,9 @@ class Solution {
             }
         }
         int count = 0;
-        for(int i=0;i<grid.length;i++){
-            for(int j=0;j<grid[i].length;j++){
-                if(grid[i][j]==1) count++;
+        for(int i=0;i<visited.length;i++){
+            for(int j=0;j<visited[i].length;j++){
+                if(visited[i][j]==0 && grid[i][j]==1) count++;
             }
         }
         return count;
