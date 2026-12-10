@@ -32,12 +32,12 @@ class Solution {
     public int numIslands(char[][] grid) {
         int[][] visited = new int[grid.length][grid[0].length];
         int count = 0;
-        for(int i=0;i<grid.length;i++){
-            for(int j=0;j<grid[i].length;j++){
-                if(grid[i][j]=='1' && visited[i][j]!=1){
+        for(int i=0;i<visited.length;i++){
+            for(int j=0;j<visited[i].length;j++){
+                if(visited[i][j]!=1 && grid[i][j]=='1'){
+                    count++;
                     visited[i][j] = 1;
                     bfs(i,j,grid,visited);
-                    count++;
                 }
             }
         }
