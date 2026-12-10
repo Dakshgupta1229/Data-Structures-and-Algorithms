@@ -44,15 +44,17 @@ class Solution {
             for(int i=0;i<delrow.length;i++){
                 int new_row = row + delrow[i];
                 int new_col = column + delcol[i];
-                if(new_row>=0 && new_row<board.length && new_col>=0 && new_col<board[0].length && visited[new_row][new_col]!=1 && board[new_row][new_col]=='O'){
-                    q.offer(new Pair(new_row,new_col));
+                if(new_row>=0 && new_row<board.length && new_col>=0 && new_col<board[0].length && board[new_row][new_col]=='O' && visited[new_row][new_col]!=1){
                     visited[new_row][new_col] = 1;
+                    q.offer(new Pair(new_row,new_col));
                 }
             }
         }
         for(int i=0;i<visited.length;i++){
             for(int j=0;j<visited[i].length;j++){
-                if(visited[i][j]==0) board[i][j] = 'X';
+                if(visited[i][j]==0){
+                    board[i][j] = 'X';
+                }
             }
         }
     }
