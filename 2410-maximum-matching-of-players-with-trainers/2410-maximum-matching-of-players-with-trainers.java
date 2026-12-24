@@ -7,9 +7,9 @@ class Solution {
         int count = 0;
         while(i<players.length && j<trainers.length){
             if(players[i]<=trainers[j]){
-                count++;
                 i++;
                 j++;
+                count++;
             }
             else j++;
         }
