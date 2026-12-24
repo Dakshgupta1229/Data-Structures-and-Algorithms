@@ -1,18 +1,18 @@
 class Solution {
     public int[] rearrangeArray(int[] nums) {
-        int[] arr = new int[nums.length];
-        int i1=0;
-        int j1=1;
+        int index1 = 0;
+        int index2 = 1;
+        int[] result = Arrays.copyOf(nums,nums.length);
         for(int i=0;i<nums.length;i++){
             if(nums[i]>=0){
-                arr[i1] = nums[i];
-                i1+=2;
+                result[index1] = nums[i];
+                index1+=2;
             }
             else{
-                arr[j1] = nums[i];
-                j1+=2;
+                result[index2] = nums[i];
+                index2+=2;
             }
         }
-        return arr;
+        return result;
     }
 }
