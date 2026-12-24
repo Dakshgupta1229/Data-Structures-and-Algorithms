@@ -245,6 +245,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0557-reverse-words-in-a-string-iii](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0678-valid-parenthesis-string](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/0678-valid-parenthesis-string) |
 | [0696-count-binary-substrings](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/0696-count-binary-substrings) |
+| [0763-partition-labels](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/0763-partition-labels) |
 | [0791-custom-sort-string](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/0791-custom-sort-string) |
 | [0890-find-and-replace-pattern](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/0890-find-and-replace-pattern) |
 | [0953-verifying-an-alien-dictionary](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/0953-verifying-an-alien-dictionary) |
@@ -319,6 +320,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0455-assign-cookies](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/0455-assign-cookies) |
 | [0624-maximum-distance-in-arrays](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/0624-maximum-distance-in-arrays) |
 | [0678-valid-parenthesis-string](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/0678-valid-parenthesis-string) |
+| [0763-partition-labels](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/0763-partition-labels) |
 | [0807-max-increase-to-keep-city-skyline](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/0807-max-increase-to-keep-city-skyline) |
 | [0860-lemonade-change](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/0860-lemonade-change) |
 | [0861-score-after-flipping-matrix](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/0861-score-after-flipping-matrix) |
@@ -510,6 +512,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0658-find-k-closest-elements](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/0658-find-k-closest-elements) |
 | [0696-count-binary-substrings](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/0696-count-binary-substrings) |
+| [0763-partition-labels](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/0763-partition-labels) |
 | [0786-k-th-smallest-prime-fraction](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/0786-k-th-smallest-prime-fraction) |
 | [0832-flipping-an-image](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/0832-flipping-an-image) |
 | [0876-middle-of-the-linked-list](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/0876-middle-of-the-linked-list) |
@@ -584,6 +587,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0594-longest-harmonious-subsequence](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/0594-longest-harmonious-subsequence) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0706-design-hashmap](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/0706-design-hashmap) |
+| [0763-partition-labels](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/0763-partition-labels) |
 | [0791-custom-sort-string](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/0791-custom-sort-string) |
 | [0817-linked-list-components](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/0817-linked-list-components) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
