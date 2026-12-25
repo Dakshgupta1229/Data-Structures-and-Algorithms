@@ -1,18 +1,17 @@
 class Solution {
     public long getDescentPeriods(int[] prices) {
-        int i=0;
-        int j=1;
-        long count = 1;
-        while(j<prices.length){
-            if(prices[j]-prices[j-1]==(-1)){
-                count = count + ((long)j - (long)i + (long)1);
-            }
-            else{
-                i = j;
+        long sum = 0;
+        int count = 1;
+        for(int i=0;i<prices.length-1;i++){
+            if(prices[i]-prices[i+1]==1){
                 count++;
             }
-            j++;
+            else{
+                sum = sum + (long)((long)count * ((long)count+1))/(long)2;
+                count = 1;
+            }
         }
-        return count;
+        sum = sum + (long) ((long)count * ((long)count+1))/(long)2;
+        return sum;
     }
 }
