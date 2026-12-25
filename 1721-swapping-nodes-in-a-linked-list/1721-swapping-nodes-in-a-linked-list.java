@@ -21,19 +21,19 @@ class Solution {
 
     public ListNode swapNodes(ListNode head, int k) {
         int n = size(head);
-        ListNode temp1 = null;
-        ListNode temp2 = null;
-        int count = 1;
+        ListNode first = null;
+        ListNode second = null;
         ListNode temp = head;
-        while(temp!=null){
-            if(count==k) temp1 = temp;
-            if(count==(n-k+1)) temp2 = temp;
-            temp = temp.next;
-            count++;
+        for(int i=0;i<n;i++){
+            if((i+1)==k){
+                first = head;
+            }
+            if(i==(n-k)) second = head;
+            head = head.next;
         }
-        int val = temp1.val;
-        temp1.val = temp2.val;
-        temp2.val = val;
-        return head;
+        int value = first.val;
+        first.val = second.val;
+        second.val = value;
+        return temp;
     }
 }
