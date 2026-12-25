@@ -10,14 +10,14 @@
  */
 class Solution {
     public ListNode partition(ListNode head, int x) {
-        ListNode less = new ListNode(1000);
-        ListNode greater = new ListNode(1000);
-        ListNode l = less;
+        ListNode lesser = new ListNode(10);
+        ListNode l = lesser;
+        ListNode greater = new ListNode(10);
         ListNode g = greater;
         while(head!=null){
             if(head.val<x){
-                less.next = head;
-                less = less.next;
+                lesser.next = head;
+                lesser = lesser.next;
             }
             else{
                 greater.next = head;
@@ -26,7 +26,7 @@ class Solution {
             head = head.next;
         }
         greater.next = null;
-        less.next = g.next;
+        lesser.next = g.next;
         return l.next;
     }
 }
