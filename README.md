@@ -79,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0904-fruit-into-baskets](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/0904-fruit-into-baskets) |
 | [0905-sort-array-by-parity](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/0905-sort-array-by-parity) |
 | [0908-smallest-range-i](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/0908-smallest-range-i) |
+| [0922-sort-array-by-parity-ii](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/0922-sort-array-by-parity-ii) |
 | [0930-binary-subarrays-with-sum](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/0930-binary-subarrays-with-sum) |
 | [0942-di-string-match](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/0942-di-string-match) |
 | [0953-verifying-an-alien-dictionary](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/0953-verifying-an-alien-dictionary) |
@@ -397,6 +398,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0791-custom-sort-string](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/0791-custom-sort-string) |
 | [0881-boats-to-save-people](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/0881-boats-to-save-people) |
 | [0905-sort-array-by-parity](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/0905-sort-array-by-parity) |
+| [0922-sort-array-by-parity-ii](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/0922-sort-array-by-parity-ii) |
 | [0977-squares-of-a-sorted-array](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/0977-squares-of-a-sorted-array) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1005-maximize-sum-of-array-after-k-negations](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/1005-maximize-sum-of-array-after-k-negations) |
@@ -558,6 +560,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0881-boats-to-save-people](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/0881-boats-to-save-people) |
 | [0905-sort-array-by-parity](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/0905-sort-array-by-parity) |
 | [0917-reverse-only-letters](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/0917-reverse-only-letters) |
+| [0922-sort-array-by-parity-ii](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/0922-sort-array-by-parity-ii) |
 | [0942-di-string-match](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/0942-di-string-match) |
 | [0977-squares-of-a-sorted-array](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/0977-squares-of-a-sorted-array) |
 | [0986-interval-list-intersections](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/0986-interval-list-intersections) |
