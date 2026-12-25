@@ -11,9 +11,9 @@ class Solution {
                 high--;
             }
             else if(nums[mid]==0){
-                int temp = nums[low];
-                nums[low] = nums[mid];
-                nums[mid] = temp;
+                int temp = nums[mid];
+                nums[mid] = nums[low];
+                nums[low] = temp;
                 mid++;
                 low++;
             }
