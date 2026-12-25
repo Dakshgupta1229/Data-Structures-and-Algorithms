@@ -12,29 +12,30 @@ class Solution {
     public void reorderList(ListNode head) {
         ListNode slow = head;
         ListNode fast = head;
-        while(fast.next!=null && fast.next.next!=null){
+        while(fast!=null && fast.next!=null){
             slow = slow.next;
             fast = fast.next.next;
         }
-        ListNode curr = slow.next;
+        ListNode list = slow.next;
         slow.next = null;
         ListNode prev = null;
         ListNode temp = null;
+        ListNode curr = list;
         while(curr!=null){
             temp = curr.next;
             curr.next = prev;
             prev = curr;
             curr = temp;
         }
-        ListNode result = new ListNode(100);
+        ListNode result = new ListNode(10);
         ListNode r = result;
         while(head!=null && prev!=null){
             result.next = head;
-            result = result.next;
             head = head.next;
-            result.next = prev;
             result = result.next;
+            result.next = prev;
             prev = prev.next;
+            result = result.next;
         }
         if(head!=null) result.next = head;
         if(prev!=null) result.next = prev;
