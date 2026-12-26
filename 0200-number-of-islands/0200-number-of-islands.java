@@ -7,6 +7,7 @@ class Pair{
     }
 }
 
+
 class Solution {
 
     void bfs(int row,int column,char[][] grid,int[][] visited){
@@ -21,9 +22,9 @@ class Solution {
             for(int i=0;i<delrow.length;i++){
                 int new_row = r + delrow[i];
                 int new_col = c + delcol[i];
-                if(new_row>=0 && new_row<grid.length && new_col>=0 && new_col<grid[0].length && grid[new_row][new_col]=='1' && visited[new_row][new_col]!=1){
-                    visited[new_row][new_col] = 1;
+                if(new_row>=0 && new_row<grid.length && new_col>=0 && new_col<grid[0].length && visited[new_row][new_col]!=1 && grid[new_row][new_col]=='1'){
                     q.offer(new Pair(new_row,new_col));
+                    visited[new_row][new_col] = 1;
                 }
             }
         }
@@ -32,12 +33,12 @@ class Solution {
     public int numIslands(char[][] grid) {
         int[][] visited = new int[grid.length][grid[0].length];
         int count = 0;
-        for(int i=0;i<visited.length;i++){
-            for(int j=0;j<visited[i].length;j++){
-                if(visited[i][j]!=1 && grid[i][j]=='1'){
-                    count++;
+        for(int i=0;i<grid.length;i++){
+            for(int j=0;j<grid[i].length;j++){
+                if(grid[i][j]=='1' && visited[i][j]!=1){
                     visited[i][j] = 1;
                     bfs(i,j,grid,visited);
+                    count++;
                 }
             }
         }
