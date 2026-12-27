@@ -1,5 +1,6 @@
 class Solution {
     public boolean canFinish(int numCourses, int[][] prerequisites) {
+        ArrayList<Integer> result = new ArrayList<>();
         ArrayList<ArrayList<Integer>> adj = new ArrayList<>();
         int[] indegree = new int[numCourses];
         for(int i=0;i<numCourses;i++){
@@ -13,22 +14,22 @@ class Solution {
         }
         Queue<Integer> q = new LinkedList<>();
         for(int i=0;i<indegree.length;i++){
-            if(indegree[i]==0) q.offer(i);
+            if(indegree[i]==0){
+                q.offer(i);
+            }
         }
-        ArrayList<Integer> result = new ArrayList<>();
         while(q.size()>0){
             int ele = q.peek();
-            result.add(ele);
             q.poll();
+            result.add(ele);
             ArrayList<Integer> list = adj.get(ele);
             for(int i=0;i<list.size();i++){
-                int value = list.get(i);
-                indegree[value]--;
-                if(indegree[value]==0) q.offer(value);
+                indegree[list.get(i)]--;
+                if(indegree[list.get(i)]==0) q.offer(list.get(i));
             }
         }
         if(result.size()==numCourses) return true;
         return false;
-        
+
     }
 }
