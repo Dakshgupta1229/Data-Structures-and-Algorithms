@@ -37,16 +37,16 @@ class Solution {
         }
         while(q.size()>0){
             int row = q.peek().first;
-            int column = q.peek().second;
+            int col = q.peek().second;
             q.poll();
             int[] delrow = {0,-1,0,1};
             int[] delcol = {-1,0,1,0};
             for(int i=0;i<delrow.length;i++){
                 int new_row = row + delrow[i];
-                int new_col = column + delcol[i];
+                int new_col = col + delcol[i];
                 if(new_row>=0 && new_row<board.length && new_col>=0 && new_col<board[0].length && board[new_row][new_col]=='O' && visited[new_row][new_col]!=1){
-                    visited[new_row][new_col] = 1;
                     q.offer(new Pair(new_row,new_col));
+                    visited[new_row][new_col] = 1;
                 }
             }
         }
@@ -57,5 +57,6 @@ class Solution {
                 }
             }
         }
+
     }
 }
