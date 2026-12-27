@@ -7,41 +7,41 @@ class Pair{
     }
 }
 
-
 class Solution {
     public int orangesRotting(int[][] grid) {
+        int count = 0;
         int[][] visited = new int[grid.length][grid[0].length];
         Queue<Pair> q = new LinkedList<>();
         for(int i=0;i<grid.length;i++){
             for(int j=0;j<grid[i].length;j++){
                 if(grid[i][j]==2){
-                    visited[i][j] = 1;
                     q.offer(new Pair(i,j));
+                    visited[i][j] = 1;
                 }
             }
         }
-        int count = 0;
         while(q.size()>0){
             int n = q.size();
             boolean flag = false;
-            for(int i=0;i<n;i++){
-                int row = q.peek().first;
-                int column = q.peek().second;
-                grid[row][column] = 2;
+            while(n>0){
+                int r = q.peek().first;
+                int c = q.peek().second;
+                grid[r][c] = 2;
                 q.poll();
                 int[] delrow = {0,-1,0,1};
                 int[] delcol = {-1,0,1,0};
-                for(int j=0;j<delrow.length;j++){
-                    int new_row = row + delrow[j];
-                    int new_col = column + delcol[j];
-                    if(new_row>=0 && new_row<grid.length && new_col>=0 && new_col<grid[0].length && visited[new_row][new_col]!=1 && grid[new_row][new_col]==1){
-                        flag = true;
-                        visited[new_row][new_col] = 1;
+                for(int i=0;i<delrow.length;i++){
+                    int new_row = r + delrow[i];
+                    int new_col = c + delcol[i];
+                    if(new_row>=0 && new_row<grid.length && new_col>=0 && new_col<grid[0].length && grid[new_row][new_col]==1 && visited[new_row][new_col]!=1){
                         q.offer(new Pair(new_row,new_col));
+                        visited[new_row][new_col] = 1;
+                        flag = true;
                     }
                 }
+                n--;
             }
-            if(flag==true) count++;
+            if(flag==true ) count++;
         }
         for(int i=0;i<grid.length;i++){
             for(int j=0;j<grid[i].length;j++){
