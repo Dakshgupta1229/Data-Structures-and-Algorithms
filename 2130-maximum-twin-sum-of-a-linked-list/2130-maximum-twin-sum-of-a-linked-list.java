@@ -10,15 +10,31 @@
  */
 class Solution {
     public int pairSum(ListNode head) {
-        ArrayList<Integer> list = new ArrayList<>();
-        while(head!=null){
-            list.add(head.val);
-            head = head.next;
+        ListNode slow = head;
+        ListNode fast = head;
+        while(fast.next!=null && fast.next.next!=null){
+            slow = slow.next;
+            fast = fast.next.next;
+        }
+        ListNode t = slow.next;
+        slow.next = null;
+        ListNode prev = null;
+        ListNode curr = t;
+        ListNode temp = null;
+        while(curr!=null){
+            temp = curr.next;
+            curr.next = prev;
+            prev = curr;
+            curr = temp;
         }
         int max_sum = 0;
-        for(int i=0;i<=list.size()/2;i++){
-            int sum = list.get(i) + list.get(list.size()-i-1);
-            if(max_sum<sum) max_sum = sum;
+        while(head!=null && prev!=null){
+            int sum = head.val + prev.val;
+            if(max_sum<sum){
+                max_sum = sum;
+            }
+            head = head.next;
+            prev = prev.next;
         }
         return max_sum;
     }
