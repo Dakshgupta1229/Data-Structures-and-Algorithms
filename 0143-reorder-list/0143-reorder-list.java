@@ -16,11 +16,10 @@ class Solution {
             slow = slow.next;
             fast = fast.next.next;
         }
-        ListNode list = slow.next;
+        ListNode curr = slow.next;
         slow.next = null;
         ListNode prev = null;
         ListNode temp = null;
-        ListNode curr = list;
         while(curr!=null){
             temp = curr.next;
             curr.next = prev;
