@@ -10,23 +10,24 @@
  */
 class Solution {
     public ListNode partition(ListNode head, int x) {
-        ListNode lesser = new ListNode(10);
-        ListNode l = lesser;
+        ListNode less = new ListNode(10);
+        ListNode l = less;
         ListNode greater = new ListNode(10);
         ListNode g = greater;
         while(head!=null){
             if(head.val<x){
-                lesser.next = head;
-                lesser = lesser.next;
+                less.next = head;
+                head = head.next;
+                less = less.next;
             }
             else{
                 greater.next = head;
+                head = head.next;
                 greater = greater.next;
             }
-            head = head.next;
         }
         greater.next = null;
-        lesser.next = g.next;
+        less.next = g.next;
         return l.next;
     }
 }
