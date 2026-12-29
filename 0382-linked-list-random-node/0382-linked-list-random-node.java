@@ -11,18 +11,19 @@
 class Solution {
     List<Integer> list = new ArrayList<>();
     public Solution(ListNode head) {
-        ListNode temp = head;
-        while(temp!=null){
-            list.add(temp.val);
-            temp = temp.next;
+        while(head!=null){
+            list.add(head.val);
+            head = head.next;
         }
     }
     
     public int getRandom() {
+        int n = list.size() - 1;
+        Random random = new Random();
         int min = 0;
-        int max = list.size()-1;
-        int number = (int)(Math.random() * (max-min+1)) + min;
-        return list.get(number);
+        int max = n;
+        int index = random.nextInt(max-min+1) + min;
+        return list.get(index);
     }
 }
 
