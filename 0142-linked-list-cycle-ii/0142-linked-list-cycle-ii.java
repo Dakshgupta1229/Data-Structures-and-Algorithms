@@ -13,21 +13,17 @@ public class Solution {
     public ListNode detectCycle(ListNode head) {
         ListNode slow = head;
         ListNode fast = head;
-        boolean flag = false;
-        while(fast!=null && fast.next!=null){
+        while(true){
+            if(fast==null || fast.next==null) return null;
             slow = slow.next;
             fast = fast.next.next;
-            if(slow==fast){
-                flag = true;
-                break;
-            }
+            if(slow==fast) break;
         }
-        if(flag==false) return null;
         ListNode temp = head;
         while(true){
-            if(temp==slow) return temp;
-            temp = temp.next;
+            if(slow==temp) return slow;
             slow = slow.next;
+            temp = temp.next;
         }
     }
 }
