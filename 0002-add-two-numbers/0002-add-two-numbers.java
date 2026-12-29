@@ -10,55 +10,43 @@
  */
 class Solution {
     public ListNode addTwoNumbers(ListNode l1, ListNode l2) {
-        ListNode temp = new ListNode(1000);
-        ListNode t = temp;
         int carry = 0;
+        ListNode result = new ListNode(10);
+        ListNode r = result;
         while(l1!=null && l2!=null){
             int sum = l1.val + l2.val + carry;
-            int digit = sum;
-            if(sum>=10){
-                digit = digit%10;
-                carry = 1;
-            }
+            int digit = sum%10;
+            sum = sum/10;
+            if(sum!=0) carry = sum;
             else carry = 0;
-            ListNode tt = new ListNode(digit);
-            temp.next = tt;
-            temp = temp.next;
+            result.next = new ListNode(digit);
+            result = result.next;
             l1 = l1.next;
             l2 = l2.next;
         }
         while(l1!=null){
             int sum = l1.val + carry;
-            int digit = sum;
-            if(sum>=10){
-                digit = digit%10;
-                carry = 1;
-            }
+            int digit = sum%10;
+            sum = sum/10;
+            if(sum!=0) carry = sum;
             else carry = 0;
-            ListNode tt = new ListNode(digit);
-            temp.next = tt;
-            temp = temp.next;
+            result.next = new ListNode(digit);
+            result = result.next;
             l1 = l1.next;
         }
         while(l2!=null){
             int sum = l2.val + carry;
-            int digit = sum;
-            if(sum>=10){
-                digit = digit%10;
-                carry = 1;
-            }
+            int digit = sum%10;
+            sum = sum/10;
+            if(sum!=0) carry = sum;
             else carry = 0;
-            ListNode tt = new ListNode(digit);
-            temp.next = tt;
-            temp = temp.next;
+            result.next = new ListNode(digit);
+            result = result.next;
             l2 = l2.next;
         }
         if(carry!=0){
-            ListNode tt = new ListNode(carry);
-            temp.next = tt;
-            temp = temp.next;
+            result.next = new ListNode(carry);
         }
-        temp.next = null;
-        return t.next;
+        return r.next;
     }
 }
