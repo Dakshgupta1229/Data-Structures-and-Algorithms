@@ -14,8 +14,8 @@ public class Solution {
     int size(ListNode head){
         int count = 0;
         while(head!=null){
-            head = head.next;
             count++;
+            head = head.next;
         }
         return count;
     }
