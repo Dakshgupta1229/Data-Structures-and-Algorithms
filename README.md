@@ -1004,6 +1004,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
 | [0641-design-circular-deque](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/0641-design-circular-deque) |
 | [0706-design-hashmap](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/0706-design-hashmap) |
+| [0707-design-linked-list](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/0707-design-linked-list) |
 | [0725-split-linked-list-in-parts](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/0725-split-linked-list-in-parts) |
 | [0817-linked-list-components](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/0817-linked-list-components) |
 | [0876-middle-of-the-linked-list](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/0876-middle-of-the-linked-list) |
@@ -1374,6 +1375,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0449-serialize-and-deserialize-bst](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/0449-serialize-and-deserialize-bst) |
 | [0641-design-circular-deque](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/0641-design-circular-deque) |
 | [0706-design-hashmap](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/0706-design-hashmap) |
+| [0707-design-linked-list](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/0707-design-linked-list) |
 | [1261-find-elements-in-a-contaminated-binary-tree](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/1261-find-elements-in-a-contaminated-binary-tree) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/1357-apply-discount-every-n-orders) |
