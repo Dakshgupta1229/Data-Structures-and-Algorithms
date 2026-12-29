@@ -10,16 +10,16 @@
  */
 class Solution {
     public ListNode deleteDuplicates(ListNode head) {
-        ListNode temp = new ListNode(1000);
-        ListNode t = temp;
+        ListNode result = new ListNode(1000);
+        ListNode r = result;
         while(head!=null){
-            if(temp.val!=head.val){
-                temp.next = head;
-                temp = temp.next;
+            if(result.val!=head.val){
+                result.next = head;
+                result = result.next;
             }
             head = head.next;
         }
-        temp.next = null;
-        return t.next;
+        result.next = null;
+        return r.next;
     }
 }
