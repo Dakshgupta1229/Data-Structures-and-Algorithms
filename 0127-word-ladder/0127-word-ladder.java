@@ -15,22 +15,19 @@ class Solution {
             set.add(str);
         }
         Queue<Pair> q = new LinkedList<>();
-        if(set.contains(beginWord)) set.remove(beginWord);
         q.offer(new Pair(beginWord,1));
         while(q.size()>0){
             String str = q.peek().first;
             int dist = q.peek().second;
             q.poll();
             for(int i=0;i<str.length();i++){
+                StringBuilder ss = new StringBuilder(str);
                 for(int j=0;j<26;j++){
-                    char ch = (char)(j+97);
-                    StringBuilder ss = new StringBuilder(str);
-                    ss.setCharAt(i,ch);
-                    String ss2 = ss.toString();
-                    if(set.contains(ss2)){
-                        if(ss2.equals(endWord)) return dist+1;
-                        q.offer(new Pair(ss2,dist+1));
-                        set.remove(ss2);
+                    ss.setCharAt(i,(char)(97+j));
+                    if(set.contains(ss.toString())){
+                        if(ss.toString().equals(endWord)) return dist+1;
+                        q.offer(new Pair(ss.toString(),dist+1));
+                        set.remove(ss.toString());
                     }
                 }
             }
