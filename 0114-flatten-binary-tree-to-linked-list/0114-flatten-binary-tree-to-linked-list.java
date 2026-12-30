@@ -15,25 +15,28 @@
  */
 class Solution {
 
-    void traverse(TreeNode root,List<TreeNode> list){
+    void preorder(TreeNode root,List<TreeNode> list){
         if(root==null) return;
         list.add(root);
-        traverse(root.left,list);
-        traverse(root.right,list);
+        preorder(root.left,list);
+        preorder(root.right,list);
     }
 
     public void flatten(TreeNode root) {
+        if(root==null) return;
         List<TreeNode> list = new ArrayList<>();
-        traverse(root,list);
-        TreeNode newroot = new TreeNode(10);
-        TreeNode t = newroot;
-        for(int i=0;i<list.size();i++){
+        preorder(root,list);
+        TreeNode root2 = list.get(0);
+        TreeNode result = root2;
+        root2.left = null;
+        root2.right = null;
+        for(int i=1;i<list.size();i++){
             TreeNode temp = list.get(i);
             temp.left = null;
             temp.right = null;
-            newroot.right = temp;
-            newroot = newroot.right;
+            root2.right = temp;
+            root2 = root2.right;
         }
-        root = t.right;
+        root = result;
     }
 }
