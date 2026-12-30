@@ -18,28 +18,26 @@ class Solution {
             }
         }
         if(grid[0][0]==1) return -1;
-        distance[0][0] = 1;
         Queue<Pair> q = new LinkedList<>();
+        distance[0][0] = 1;
         q.offer(new Pair(1,0,0));
         while(q.size()>0){
             int dist = q.peek().first;
             int row = q.peek().second;
             int col = q.peek().third;
             q.poll();
-            int[] delrow = {-1,0,1,0,-1,-1,1,1};
-            int[] delcol = {0,-1,0,1,-1,1,-1,1};
+            int[] delrow = {0,-1,0,1,-1,-1,1,1};
+            int[] delcol = {-1,0,1,0,-1,1,-1,1};
             for(int i=0;i<delrow.length;i++){
-                int newrow = delrow[i] + row;
-                int newcol = delcol[i] + col;
-                if(newrow>=0 && newrow<grid.length && newcol>=0 && newcol<grid[0].length && grid[newrow][newcol]==0 && distance[newrow][newcol]>dist+1){
-                    distance[newrow][newcol] = dist + 1;
-                    q.offer(new Pair(dist+1,newrow,newcol));
+                int new_row = delrow[i] + row;
+                int new_col = delcol[i] + col;
+                if(new_row>=0 && new_row<grid.length && new_col>=0 && new_col<grid[0].length && grid[new_row][new_col]==0 && distance[new_row][new_col]>dist+1){
+                    distance[new_row][new_col] = dist + 1;
+                    q.offer(new Pair(dist+1,new_row,new_col));
                 }
             }
         }
-        if(distance[grid.length-1][grid[0].length-1]==Integer.MAX_VALUE){
-            return -1;
-        }
+        if(distance[grid.length-1][grid[0].length-1]==Integer.MAX_VALUE) return -1;
         return distance[grid.length-1][grid[0].length-1];
     }
 }
