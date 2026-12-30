@@ -11,37 +11,51 @@
 class Solution {
     public ListNode reverseBetween(ListNode head, int left, int right) {
         if(left==right) return head;
+        ListNode result = head;
         ListNode first = null;
         ListNode second = null;
         ListNode third = null;
         ListNode fourth = null;
         int count = 1;
-        ListNode temp = head;
-        while(temp!=null){
-            if(count==left-1) first = temp;
-            if(count==left) second = temp;
-            if(count==right) third = temp;
-            if(count==(right+1)) fourth = temp;
+        while(head!=null){
+            if(count==left-1) first = head;
+            if(count==left) second = head;
+            if(count==right) third = head;
+            if(count==right+1) fourth = head;
+            head = head.next;
             count++;
-            temp = temp.next;
         }
-        if(left!=1) first.next = null;
-         third.next = null;
+        if(left==1){
+            third.next = null;
+            ListNode prev = null;
+            ListNode temp = null;
+            ListNode curr = second;
+            while(curr!=null){
+                temp = curr.next;
+                curr.next = prev;
+                prev = curr;
+                curr = temp;
+            }
+            ListNode temp2 = prev;
+            while(temp2.next!=null) temp2 = temp2.next;
+            temp2.next = fourth;
+            return prev;
+        }
+        first.next = null;
+        third.next = null;
         ListNode prev = null;
         ListNode curr = second;
-        ListNode temp2 = null;
+        ListNode temp = second;
         while(curr!=null){
             temp = curr.next;
             curr.next = prev;
             prev = curr;
             curr = temp;
         }
-        if(left==1){
-            second.next = fourth;
-            return third;
-        }
         first.next = prev;
-        second.next = fourth;
-        return head;
+        ListNode temp2 = prev;
+        while(temp2.next!=null) temp2 = temp2.next;
+        temp2.next = fourth;
+        return result;
     }
 }
