@@ -19,26 +19,21 @@ class Solution {
             prev = curr;
             curr = temp;
         }
-        ListNode result = new ListNode(100);
+        ListNode result = new ListNode(10);
         ListNode r = result;
         int carry = 0;
         while(prev!=null){
-            int sum = 2 * prev.val + carry;
-            int digit = sum;
-            if(sum>=10){
-                digit = sum%10;
-                carry = 1;
-            }
+            int sum = prev.val + prev.val + carry;
+            int digit = sum%10;
+            sum = sum/10;
+            if(sum!=0) carry = sum;
             else carry = 0;
-            ListNode tt = new ListNode(digit);
-            result.next = tt;
+            result.next = new ListNode(digit);
             result = result.next;
             prev = prev.next;
         }
         if(carry!=0){
-            ListNode tt = new ListNode(carry);
-            result.next = tt;
-            result = result.next;
+            result.next = new ListNode(carry);
         }
         prev = null;
         curr = r.next;
