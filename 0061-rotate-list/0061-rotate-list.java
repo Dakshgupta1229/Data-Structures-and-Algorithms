@@ -21,21 +21,18 @@ class Solution {
 
     public ListNode rotateRight(ListNode head, int k) {
         int n = size(head);
-        if(n==0 || k==0) return head;
+        if(n==0 || k==0 || n==k || head==null || head.next==null) return head;
         k = k%n;
-        if(n==k || k==0) return head;
+        if(k==0) return head;
         ListNode temp = head;
-        ListNode first = head;
         for(int i=0;i<n-k-1;i++){
             temp = temp.next;
         }
-        ListNode second = temp.next;
+        ListNode temp2 = temp.next;
         temp.next = null;
-        ListNode third = second;
-        while(third.next!=null){
-            third = third.next;
-        }
-        third.next = head;
-        return second;
+        ListNode temp3 = temp2;
+        while(temp3!=null && temp3.next!=null) temp3 = temp3.next;
+        temp3.next = head;
+        return temp2;
     }
 }
