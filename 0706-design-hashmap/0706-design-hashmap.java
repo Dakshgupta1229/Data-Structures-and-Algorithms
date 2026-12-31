@@ -1,44 +1,35 @@
 class Node{
     int key;
-    int value;
+    int val;
     Node next;
-    Node(int key,int value){
+    Node(int key,int val){
         this.key = key;
-        this.value = value;
-        next = null;
+        this.val = val;
+        this.next = null;
     }
 }
 
 class MyHashMap {
     Node head;
-    int size;
     public MyHashMap() {
         head = null;
-        size=0;
     }
     
     public void put(int key, int value) {
-        if(head==null){
-            Node t = new Node(key,value);
-            head = t;
-            size++;
+        int check = get(key);
+        if(check==-1){
+            Node temp = new Node(key,value);
+            temp.next = head;
+            head = temp;
         }
         else{
-            boolean flag = false;
             Node temp = head;
             while(temp!=null){
                 if(temp.key==key){
-                    temp.value = value;
-                    flag = true;
+                    temp.val = value;
                     break;
                 }
                 temp = temp.next;
-            }
-            if(flag==false){
-                Node t = new Node(key,value);
-                t.next = head;
-                head = t;
-                size++;
             }
         }
     }
@@ -46,9 +37,7 @@ class MyHashMap {
     public int get(int key) {
         Node temp = head;
         while(temp!=null){
-            if(temp.key==key){
-                return temp.value;
-            }
+            if(temp.key==key) return temp.val;
             temp = temp.next;
         }
         return -1;
@@ -60,16 +49,13 @@ class MyHashMap {
             head = head.next;
             return;
         }
-        if(head.next==null) return;
-        else{
-            Node temp = head;
-            while(temp!=null && temp.next!=null && temp.next.key!=key){
-                temp = temp.next;
-            }
-            if(temp!=null && temp.next!=null && temp.next.key==key){
+        Node temp = head;
+        while(temp.next!=null){
+            if(temp.next.key==key){
                 temp.next = temp.next.next;
                 return;
             }
+            temp = temp.next;
         }
     }
 }
