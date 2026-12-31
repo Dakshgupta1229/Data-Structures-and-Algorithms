@@ -37,11 +37,10 @@ class Solution {
             slow = slow.next;
             fast = fast.next.next;
         }
-        ListNode temp = slow.next;
+        ListNode temp1 = slow.next;
         slow.next = null;
         ListNode list1 = insertionSortList(head);
-        ListNode list2 = insertionSortList(temp);
-        ListNode result = merge(list1,list2);
-        return result;
+        ListNode list2 = insertionSortList(temp1);
+        return merge(list1,list2);
     }
 }
