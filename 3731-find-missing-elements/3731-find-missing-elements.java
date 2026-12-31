@@ -9,10 +9,10 @@ class Solution {
             if(max_ele<nums[i]) max_ele = nums[i];
             set.add(nums[i]);
         }
-
         for(int i=min_ele;i<=max_ele;i++){
             if(!set.contains(i)) list.add(i);
         }
         return list;
+
     }
 }
