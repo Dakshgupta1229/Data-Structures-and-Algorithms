@@ -1,21 +1,19 @@
 class Solution {
     public int[] pivotArray(int[] nums, int pivot) {
-        ArrayList<Integer> list1 = new ArrayList<>();
-        int count = 0;
+        int[] result = new int[nums.length];
+        ArrayList<Integer> list = new ArrayList<>();
         for(int i=0;i<nums.length;i++){
-            if(nums[i]<pivot) list1.add(nums[i]);
-            if(nums[i]==pivot) count++;
-        }
-        for(int i=0;i<count;i++){
-            list1.add(pivot);
+            if(nums[i]<pivot) list.add(nums[i]);
         }
         for(int i=0;i<nums.length;i++){
-            if(nums[i]>pivot) list1.add(nums[i]);
+            if(nums[i]==pivot) list.add(nums[i]);
         }
-        for(int i=0;i<list1.size();i++){
-            nums[i] = list1.get(i);
+        for(int i=0;i<nums.length;i++){
+            if(nums[i]>pivot) list.add(nums[i]);
         }
-        
-        return nums;
+        for(int i=0;i<list.size();i++){
+            result[i] = list.get(i);
+        }
+        return result;
     }
 }
