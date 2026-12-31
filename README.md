@@ -129,6 +129,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1685-sum-of-absolute-differences-in-a-sorted-array](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/1685-sum-of-absolute-differences-in-a-sorted-array) |
 | [1695-maximum-erasure-value](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/1695-maximum-erasure-value) |
 | [1710-maximum-units-on-a-truck](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/1710-maximum-units-on-a-truck) |
+| [1769-minimum-number-of-operations-to-move-all-balls-to-each-box](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/1769-minimum-number-of-operations-to-move-all-balls-to-each-box) |
 | [1827-minimum-operations-to-make-the-array-increasing](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/1827-minimum-operations-to-make-the-array-increasing) |
 | [1901-find-a-peak-element-ii](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/1901-find-a-peak-element-ii) |
 | [1909-remove-one-element-to-make-the-array-strictly-increasing](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/1909-remove-one-element-to-make-the-array-strictly-increasing) |
@@ -242,6 +243,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1525-number-of-good-ways-to-split-a-string](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/1525-number-of-good-ways-to-split-a-string) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/1588-sum-of-all-odd-length-subarrays) |
 | [1685-sum-of-absolute-differences-in-a-sorted-array](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/1685-sum-of-absolute-differences-in-a-sorted-array) |
+| [1769-minimum-number-of-operations-to-move-all-balls-to-each-box](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/1769-minimum-number-of-operations-to-move-all-balls-to-each-box) |
 | [2024-maximize-the-confusion-of-an-exam](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/2024-maximize-the-confusion-of-an-exam) |
 | [2256-minimum-average-difference](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/2256-minimum-average-difference) |
 | [2389-longest-subsequence-with-limited-sum](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/2389-longest-subsequence-with-limited-sum) |
@@ -296,6 +298,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1668-maximum-repeating-substring](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/1668-maximum-repeating-substring) |
 | [1763-longest-nice-substring](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/1763-longest-nice-substring) |
 | [1768-merge-strings-alternately](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/1768-merge-strings-alternately) |
+| [1769-minimum-number-of-operations-to-move-all-balls-to-each-box](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/1769-minimum-number-of-operations-to-move-all-balls-to-each-box) |
 | [1844-replace-all-digits-with-characters](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/1844-replace-all-digits-with-characters) |
 | [1897-redistribute-characters-to-make-all-strings-equal](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/1897-redistribute-characters-to-make-all-strings-equal) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/1961-check-if-string-is-a-prefix-of-array) |
