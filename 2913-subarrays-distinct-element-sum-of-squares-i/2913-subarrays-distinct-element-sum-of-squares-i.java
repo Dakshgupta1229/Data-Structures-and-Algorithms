@@ -5,8 +5,7 @@ class Solution {
             Set<Integer> set = new HashSet<>();
             for(int j=i;j<nums.size();j++){
                 set.add(nums.get(j));
-                int n = set.size();
-                sum = sum + (int)Math.pow(n,2);
+                sum = sum + (int)Math.pow(set.size(),2);
             }
         }
         return sum;
