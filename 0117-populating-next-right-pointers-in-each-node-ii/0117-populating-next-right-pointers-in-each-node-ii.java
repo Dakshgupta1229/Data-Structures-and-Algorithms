@@ -22,35 +22,31 @@ class Node {
 */
 
 class Solution {
-
-    void level_order(Node root){
-        ListNode result = new ListNode(10);
-        ListNode r = result;
+    public Node connect(Node root) {
+        if(root==null) return root;
         Queue<Node> q = new LinkedList<>();
         q.offer(root);
         while(q.size()>0){
             int n = q.size();
-            ArrayList<Node> list = new ArrayList<>();
+            List<Node> list = new ArrayList<>();
             for(int i=0;i<n;i++){
                 Node temp = q.peek();
-                list.add(temp);
                 q.poll();
+                list.add(temp);
                 if(temp.left!=null) q.offer(temp.left);
                 if(temp.right!=null) q.offer(temp.right);
             }
-            if(list.size()>1){
-                for(int i=0;i<list.size()-1;i++){
-                    Node temp1 = list.get(i);
-                    Node temp2 = list.get(i+1);
-                    temp1.next = temp2;
-                }
+            if(list.size()==1){
+                Node temp = list.get(0);
+                temp.next = null;
+            }
+            for(int i=0;i<list.size()-1;i++){
+                Node temp1 = list.get(i);
+                Node temp2 = list.get(i+1);
+                temp1.next = temp2;
+                temp2.next = null;
             }
         }
-    }
-
-    public Node connect(Node root) {
-        if(root==null) return root;
-        level_order(root);
         return root;
     }
 }
