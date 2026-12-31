@@ -17,11 +17,11 @@ class Solution {
                 distance[i][j] = Integer.MAX_VALUE;
             }
         }
-        PriorityQueue<Pair> pq = new PriorityQueue<>((a,b) -> Integer.compare(a.first,b.first));
         distance[0][0] = 0;
+        PriorityQueue<Pair> pq = new PriorityQueue<>((a,b) -> Integer.compare(a.first,b.first));
         pq.offer(new Pair(0,0,0));
         while(pq.size()>0){
-            int dist = pq.peek().first;
+            int diff = pq.peek().first;
             int row = pq.peek().second;
             int col = pq.peek().third;
             pq.poll();
@@ -31,7 +31,7 @@ class Solution {
                 int new_row = delrow[i] + row;
                 int new_col = delcol[i] + col;
                 if(new_row>=0 && new_row<heights.length && new_col>=0 && new_col<heights[0].length){
-                    int new_effort = Math.max(Math.abs(heights[row][col]- heights[new_row][new_col]),dist);
+                    int new_effort = Math.max(Math.abs(heights[new_row][new_col] - heights[row][col]),diff);
                     if(distance[new_row][new_col]>new_effort){
                         distance[new_row][new_col] = new_effort;
                         pq.offer(new Pair(new_effort,new_row,new_col));
