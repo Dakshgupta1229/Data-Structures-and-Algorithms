@@ -11,22 +11,22 @@
 class Solution {
 
     ListNode merge(ListNode list1,ListNode list2){
-        ListNode temp = new ListNode(10);
-        ListNode t = temp;
+        ListNode result = new ListNode(10);
+        ListNode r = result;
         while(list1!=null && list2!=null){
-            if(list1.val<=list2.val){
-                temp.next = list1;
+            if(list1.val<list2.val){
+                result.next = list1;
                 list1 = list1.next;
             }
             else{
-                temp.next = list2;
+                result.next = list2;
                 list2 = list2.next;
             }
-            temp = temp.next;
+            result = result.next;
         }
-        if(list1!=null) temp.next = list1;
-        if(list2!=null) temp.next = list2;
-        return t.next;
+        if(list1!=null) result.next = list1;
+        if(list2!=null) result.next = list2;
+        return r.next;
     }
 
     public ListNode sortList(ListNode head) {
@@ -37,11 +37,10 @@ class Solution {
             slow = slow.next;
             fast = fast.next.next;
         }
-        ListNode temp = slow.next;
+        ListNode temp1 = slow.next;
         slow.next = null;
         ListNode list1 = sortList(head);
-        ListNode list2 = sortList(temp);
-        ListNode result = merge(list1,list2);
-        return result;
+        ListNode list2 = sortList(temp1);
+        return merge(list1,list2);
     }
 }
