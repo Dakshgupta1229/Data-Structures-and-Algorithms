@@ -1,11 +1,15 @@
 class Solution {
     public int minPairSum(int[] nums) {
         Arrays.sort(nums);
-        int max_sum = 0;
-        for(int i=0;i<=nums.length/2;i++){
-            int sum = nums[i] + nums[nums.length-i-1];
-            if(max_sum<sum) max_sum = sum;
+        int i=0;
+        int j=nums.length-1;
+        int max_val = Integer.MIN_VALUE;
+        while(i<j){
+            int sum = nums[i] + nums[j];
+            if(max_val<sum) max_val = sum;
+            i++;
+            j--;
         }
-        return max_sum;
+        return max_val;
     }
 }
