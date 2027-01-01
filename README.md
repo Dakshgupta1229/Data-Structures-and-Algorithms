@@ -182,6 +182,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2559-count-vowel-strings-in-ranges](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/2559-count-vowel-strings-in-ranges) |
 | [2562-find-the-array-concatenation-value](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/2562-find-the-array-concatenation-value) |
 | [2570-merge-two-2d-arrays-by-summing-values](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/2570-merge-two-2d-arrays-by-summing-values) |
+| [2610-convert-an-array-into-a-2d-array-with-conditions](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/2610-convert-an-array-into-a-2d-array-with-conditions) |
 | [2614-prime-in-diagonal](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/2614-prime-in-diagonal) |
 | [2657-find-the-prefix-common-array-of-two-arrays](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/2657-find-the-prefix-common-array-of-two-arrays) |
 | [2658-maximum-number-of-fish-in-a-grid](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/2658-maximum-number-of-fish-in-a-grid) |
@@ -769,6 +770,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2491-divide-players-into-teams-of-equal-skill](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/2491-divide-players-into-teams-of-equal-skill) |
 | [2521-distinct-prime-factors-of-product-of-array](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/2521-distinct-prime-factors-of-product-of-array) |
 | [2570-merge-two-2d-arrays-by-summing-values](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/2570-merge-two-2d-arrays-by-summing-values) |
+| [2610-convert-an-array-into-a-2d-array-with-conditions](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/2610-convert-an-array-into-a-2d-array-with-conditions) |
 | [2657-find-the-prefix-common-array-of-two-arrays](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/2657-find-the-prefix-common-array-of-two-arrays) |
 | [2661-first-completely-painted-row-or-column](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/2661-first-completely-painted-row-or-column) |
 | [2799-count-complete-subarrays-in-an-array](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/2799-count-complete-subarrays-in-an-array) |
