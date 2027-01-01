@@ -115,6 +115,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1389-create-target-array-in-the-given-order](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/1389-create-target-array-in-the-given-order) |
 | [1402-reducing-dishes](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/1402-reducing-dishes) |
 | [1403-minimum-subsequence-in-non-increasing-order](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/1403-minimum-subsequence-in-non-increasing-order) |
+| [1409-queries-on-a-permutation-with-key](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/1409-queries-on-a-permutation-with-key) |
 | [1413-minimum-value-to-get-positive-step-by-step-sum](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/1413-minimum-value-to-get-positive-step-by-step-sum) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/1431-kids-with-the-greatest-number-of-candies) |
@@ -701,6 +702,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0832-flipping-an-image](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/0832-flipping-an-image) |
 | [0867-transpose-matrix](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/0867-transpose-matrix) |
 | [1389-create-target-array-in-the-given-order](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/1389-create-target-array-in-the-given-order) |
+| [1409-queries-on-a-permutation-with-key](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/1409-queries-on-a-permutation-with-key) |
 | [1929-concatenation-of-array](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/1929-concatenation-of-array) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2109-adding-spaces-to-a-string](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/2109-adding-spaces-to-a-string) |
@@ -1687,6 +1689,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0493-reverse-pairs](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/0493-reverse-pairs) |
+| [1409-queries-on-a-permutation-with-key](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/1409-queries-on-a-permutation-with-key) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 ## Timsort
 |  |
@@ -1829,4 +1832,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/0278-first-bad-version) |
+## Sqrt Decomposition
+|  |
+| ------- |
+| [1409-queries-on-a-permutation-with-key](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/1409-queries-on-a-permutation-with-key) |
 <!---LeetCode Topics End-->
