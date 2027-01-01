@@ -1,14 +1,16 @@
 class Solution {
     public double minimumAverage(int[] nums) {
-        Arrays.sort(nums);
-        ArrayList<Double> list = new ArrayList<>();
-        for(int i=0;i<nums.length/2;i++){
-            double sum = (double)((double)nums[i] + (double)nums[nums.length-i-1])/2.0;
-            list.add(sum);
-        }
         double min_val = Double.MAX_VALUE;
-        for(int i=0;i<list.size();i++){
-            if(min_val>list.get(i)) min_val = list.get(i);
+        Arrays.sort(nums);
+        int i=0;
+        int j=nums.length-1;
+        while(i<j){
+            double sum = (double)nums[i] + (double)nums[j];
+            if(min_val>(double)(sum/2.0)){
+                min_val = (double)sum/2.0;
+            }
+            i++;
+            j--;
         }
         return min_val;
     }
