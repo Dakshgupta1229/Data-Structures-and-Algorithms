@@ -70,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0713-subarray-product-less-than-k](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/0713-subarray-product-less-than-k) |
 | [0733-flood-fill](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/0733-flood-fill) |
 | [0786-k-th-smallest-prime-fraction](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/0786-k-th-smallest-prime-fraction) |
+| [0804-unique-morse-code-words](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/0804-unique-morse-code-words) |
 | [0807-max-increase-to-keep-city-skyline](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/0807-max-increase-to-keep-city-skyline) |
 | [0817-linked-list-components](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/0817-linked-list-components) |
 | [0821-shortest-distance-to-a-character](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/0821-shortest-distance-to-a-character) |
@@ -326,6 +327,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0696-count-binary-substrings](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/0696-count-binary-substrings) |
 | [0763-partition-labels](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/0763-partition-labels) |
 | [0791-custom-sort-string](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/0791-custom-sort-string) |
+| [0804-unique-morse-code-words](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/0804-unique-morse-code-words) |
 | [0821-shortest-distance-to-a-character](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/0821-shortest-distance-to-a-character) |
 | [0890-find-and-replace-pattern](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/0890-find-and-replace-pattern) |
 | [0917-reverse-only-letters](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/0917-reverse-only-letters) |
@@ -763,6 +765,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0706-design-hashmap](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/0706-design-hashmap) |
 | [0763-partition-labels](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/0763-partition-labels) |
 | [0791-custom-sort-string](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/0791-custom-sort-string) |
+| [0804-unique-morse-code-words](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/0804-unique-morse-code-words) |
 | [0817-linked-list-components](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/0817-linked-list-components) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [0890-find-and-replace-pattern](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/0890-find-and-replace-pattern) |
