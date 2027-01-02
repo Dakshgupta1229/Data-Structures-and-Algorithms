@@ -232,6 +232,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3411-maximum-subarray-with-equal-products](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3417-zigzag-grid-traversal-with-skip](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/3417-zigzag-grid-traversal-with-skip) |
 | [3432-count-partitions-with-even-sum-difference](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/3432-count-partitions-with-even-sum-difference) |
+| [3446-sort-matrix-by-diagonals](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/3446-sort-matrix-by-diagonals) |
 | [3467-transform-array-by-parity](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/3467-transform-array-by-parity) |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/3471-find-the-largest-almost-missing-integer) |
 | [3483-unique-3-digit-even-numbers](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/3483-unique-3-digit-even-numbers) |
@@ -509,6 +510,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2974-minimum-number-game](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/2974-minimum-number-game) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3194-minimum-average-of-smallest-and-largest-elements](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/3194-minimum-average-of-smallest-and-largest-elements) |
+| [3446-sort-matrix-by-diagonals](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/3446-sort-matrix-by-diagonals) |
 | [3467-transform-array-by-parity](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/3467-transform-array-by-parity) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/3727-maximum-alternating-sum-of-squares) |
@@ -1034,6 +1036,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2661-first-completely-painted-row-or-column](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/2661-first-completely-painted-row-or-column) |
 | [3239-minimum-number-of-flips-to-make-binary-grid-palindromic-i](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/3239-minimum-number-of-flips-to-make-binary-grid-palindromic-i) |
 | [3417-zigzag-grid-traversal-with-skip](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/3417-zigzag-grid-traversal-with-skip) |
+| [3446-sort-matrix-by-diagonals](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/3446-sort-matrix-by-diagonals) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3643-flip-square-submatrix-vertically](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/3643-flip-square-submatrix-vertically) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/3898-find-the-degree-of-each-vertex) |
