@@ -229,6 +229,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/3217-delete-nodes-from-linked-list-present-in-array) |
 | [3232-find-if-digit-game-can-be-won](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/3232-find-if-digit-game-can-be-won) |
 | [3239-minimum-number-of-flips-to-make-binary-grid-palindromic-i](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/3239-minimum-number-of-flips-to-make-binary-grid-palindromic-i) |
+| [3248-snake-in-matrix](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/3248-snake-in-matrix) |
 | [3285-find-indices-of-stable-mountains](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/3285-find-indices-of-stable-mountains) |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/3289-the-two-sneaky-numbers-of-digitville) |
 | [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/3300-minimum-element-after-replacement-with-digit-sum) |
@@ -387,6 +388,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2981-find-longest-special-substring-that-occurs-thrice-i](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/2981-find-longest-special-substring-that-occurs-thrice-i) |
 | [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
 | [3216-lexicographically-smallest-string-after-a-swap](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/3216-lexicographically-smallest-string-after-a-swap) |
+| [3248-snake-in-matrix](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/3248-snake-in-matrix) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3713-longest-balanced-substring-i](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/3713-longest-balanced-substring-i) |
@@ -731,6 +733,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2744-find-maximum-number-of-string-pairs](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/2744-find-maximum-number-of-string-pairs) |
 | [2974-minimum-number-game](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/2974-minimum-number-game) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/3069-distribute-elements-into-two-arrays-i) |
+| [3248-snake-in-matrix](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/3248-snake-in-matrix) |
 | [3360-stone-removal-game](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/3360-stone-removal-game) |
 | [3417-zigzag-grid-traversal-with-skip](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/3417-zigzag-grid-traversal-with-skip) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Dakshgupta1229/Data-Structures-and-Algorithms/tree/master/3561-resulting-string-after-adjacent-removals) |
