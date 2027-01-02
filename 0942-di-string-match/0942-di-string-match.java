@@ -1,21 +1,20 @@
 class Solution {
     public int[] diStringMatch(String s) {
         int[] result = new int[s.length()+1];
-        Arrays.fill(result,-1);
-        int index1 = 0;
-        int index2 = s.length();
+        int i1=0;
+        int j1=s.length();
         for(int i=0;i<s.length();i++){
-            if(s.charAt(i)=='I'){
-                result[i] = index1;
-                index1++;
+            char ch = s.charAt(i);
+            if(ch=='I'){
+                result[i] = i1;
+                i1++;
             }
             else{
-                result[i] = index2;
-                index2--;
+                result[i] = j1;
+                j1--;
             }
         }
-        if(result[result.length-2]=='I') result[result.length-1] = index2;
-        else result[result.length-1] = index1;
+        result[result.length-1] = i1;
         return result;
     }
 }
